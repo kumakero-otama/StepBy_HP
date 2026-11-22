@@ -272,6 +272,7 @@
   let rankingRequestId = 0;
   let trendRequestId = 0;
   let userTrendRequestId = 0;
+  const pendingJsonRequests = new Map();
 
   function getRankingUrlBase() {
     return new URL(rankingEndpoint, window.location.href);
@@ -713,8 +714,17 @@
     return statusDetail;
   }
 
-  async function fetchJson(url) {
+  function fetchJson(url) {
+    const key = String(url);
+    if (pendingJsonRequests.has(key)) return pendingJsonRequests.get(key);
+    const request = requestJson(url).finally(() => pendingJsonRequests.delete(key));
+    pendingJsonRequests.set(key, request);
+    return request;
+  }
+
+  async function requestJson(url) {
     const response = await fetch(url, {
+      cache: "no-store",
       headers: {
         Accept: "application/json"
       }
@@ -1367,6 +1377,7 @@
   }
 
   async function loadRanking() {
+    if (!rankingList) return;
     const requestId = ++rankingRequestId;
 
     rankingList.setAttribute("aria-busy", "true");
@@ -1414,26 +1425,62 @@
     }
   }
 
+  // Serialize each panel independently. Automatic refreshes skip busy panels;
+  // a period change queues one reload using the latest selection.
+  function serializedLoader(loader) {
+    let pending = null;
+    let reloadRequested = false;
+    return function run(queueReload = false) {
+      if (pending) {
+        reloadRequested ||= queueReload;
+        return pending;
+      }
+      pending = (async () => {
+        do {
+          reloadRequested = false;
+          await loader();
+        } while (reloadRequested);
+      })().finally(() => { pending = null; });
+      return pending;
+    };
+  }
+
+  const refreshStats = serializedLoader(loadStats);
+  const refreshTrend = serializedLoader(loadStatsTrend);
+  const refreshUserTrend = serializedLoader(loadUserTrend);
+  const refreshRanking = serializedLoader(loadRanking);
+
+  function refreshVisibleData() {
+    if (document.visibilityState === "hidden") return;
+    refreshStats();
+    refreshTrend();
+    refreshUserTrend();
+    refreshRanking();
+  }
+
+  document.addEventListener("visibilitychange", refreshVisibleData);
+  window.setInterval(refreshVisibleData, 60_000);
+
   periodSelect?.addEventListener("change", () => {
     currentRankingDays = getSelectedRankingDays();
-    loadRanking();
+    rankingRequestId++;
+    refreshRanking(true);
   });
 
   trendPeriodSelect?.addEventListener("change", () => {
     currentTrendDays = getSelectedTrendDays();
-    loadStatsTrend();
+    trendRequestId++;
+    refreshTrend(true);
   });
 
   userTrendPeriodSelect?.addEventListener("change", () => {
     currentUserTrendDays = getSelectedUserTrendDays();
-    loadUserTrend();
+    userTrendRequestId++;
+    refreshUserTrend(true);
   });
 
   currentRankingDays = getSelectedRankingDays();
   currentTrendDays = getSelectedTrendDays();
   currentUserTrendDays = getSelectedUserTrendDays();
-  loadStats();
-  loadStatsTrend();
-  loadUserTrend();
-  loadRanking();
+  refreshVisibleData();
 })();
