@@ -3,6 +3,6 @@
   "version": "1.8.5",
   "private": true,
   "scripts": {
-    "test": "node test/site_language.test.js && node test/stats_refresh.test.js"
+    "test": "node test/site_language.test.js && node test/stats_refresh.test.js && node test/stats_dates.test.js"
   }
 }

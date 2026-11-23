@@ -388,10 +388,11 @@
   }
 
   function formatDateParam(date) {
-    const year = date.getFullYear();
-    const month = String(date.getMonth() + 1).padStart(2, "0");
-    const day = String(date.getDate()).padStart(2, "0");
-    return `${year}-${month}-${day}`;
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(date);
+    const value = (type) => parts.find((part) => part.type === type).value;
+    return `${value("year")}-${value("month")}-${value("day")}`;
   }
 
   function getTodayDateParam() {
@@ -399,8 +400,8 @@
   }
 
   function getTrendDateParams(days) {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    // Treat the JST calendar date as a UTC date for DST-independent date math.
+    const today = new Date(`${getTodayDateParam()}T00:00:00.000Z`);
     const safeDays = Math.max(Math.round(toNumber(days)), 1);
     const pointCount = Math.min(safeDays, safeDays <= 10 ? safeDays : 10);
 
@@ -410,8 +411,8 @@
         pointCount === 1
           ? 0
           : Math.round(((safeDays - 1) * (pointCount - 1 - index)) / (pointCount - 1));
-      date.setDate(today.getDate() - offset);
-      return formatDateParam(date);
+      date.setUTCDate(today.getUTCDate() - offset);
+      return date.toISOString().slice(0, 10);
     });
   }
 

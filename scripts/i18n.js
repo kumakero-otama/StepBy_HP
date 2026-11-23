@@ -80,6 +80,7 @@
     "総点字ブロック記録距離推移": "Total Tactile-Paving Distance Trend",
     "推移グラフの表示期間": "Trend chart period",
     "の推移": " trend",
+    "日本時間": "Japan Standard Time",
     "推移を読み込み中です。": "Loading trend…",
     "全体統計を読み込み中です。": "Loading overall statistics…",
     "全体統計を取得できませんでした。": "Could not load overall statistics.",
