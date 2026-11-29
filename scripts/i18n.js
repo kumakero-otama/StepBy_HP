@@ -5,6 +5,22 @@
   // 同じアクセシブルな要素を日本語・英語の両方で利用する。
   const STORAGE_KEY = "stepby-hp-language";
   const translations = {
+    "岡山の探究活動ブラッシュアップイベント「BeLive」にてStepByについて発表させていただきました": "We Presented StepBy at BeLive, an Inquiry Project Improvement Event in Okayama",
+    "ものづくりコンテスト「ヒーローズリーグ」で、StepByがCIVICTECH賞をいただきました": "StepBy Honored with the CIVICTECH Award at Heroes League",
+    "2026年11月14日（土）、岡山県立図書館で開催された、中高生向けの探究活動ブラッシュアップイベント「BeLive」に、中学生の探究活動のプロジェクトとしてStepByも参加させていただきました。": "On Saturday, November 14, 2026, StepBy participated as a middle school inquiry project in BeLive, an event for middle and high school students to develop their inquiry projects, held at Okayama Prefectural Library.",
+    "当日は、StepByについてプレゼンテーションをさせていただくとともに、活動をさらにブラッシュアップするための貴重なご意見やフィードバックを数多くいただきました。": "We had the opportunity to present StepBy and received many valuable comments and suggestions for improving our project.",
+    "いただいたご意見を今後の開発や活動の改善に生かしてまいります。発表をお聞きくださった皆さま、ならびにイベントに関わってくださった皆さまに、心より御礼申し上げます。": "We will use this feedback to improve our development and activities. We sincerely thank everyone who listened to our presentation and everyone involved in the event.",
+    "「ヒーローズ・リーグ」は、ものづくりを通じた出会いや挑戦を大切にしている開発コンテストです。ITを活用した作品を記録・公開できるWebサービス「ProtoPedia」に登録した作品で応募することができます。": "Heroes League is a development competition that values connections and new challenges through making things. Participants can enter with projects registered on ProtoPedia, a web service for documenting and sharing IT-based creations.",
+    "2026年11月22日（日）、ヒーローズ・リーグ2026の賞の一つである「CIVICTECH賞」の決勝審査会がオンラインで開催されました。StepByも決勝審査の対象に選出いただき、CIVICTECH賞をいただきました。": "On Sunday, November 22, 2026, the final judging session for the CIVICTECH Award, one of the awards at Heroes League 2026, was held online. We were honored to have StepBy selected for final judging and to receive the CIVICTECH Award.",
+    "このような機会をいただけたことに深く感謝するとともに、今後も皆さまからのご意見を大切にしながら、StepByの開発に取り組んでまいります。": "We are deeply grateful for this opportunity and will continue developing StepBy while valuing everyone's feedback.",
+    "決勝審査会はYouTubeでライブ配信され、アーカイブも公開されています。": "The final judging session was streamed live on YouTube, and a recording is available.",
+    "決勝審査会のアーカイブはこちら": "Watch the final judging session",
+    "からご覧いただけます。": " at this link.",
+    "コンテストや作品公開サービスについては、": "For more information about the competition and the project-sharing service, visit ",
+    "ヒーローズ・リーグ公式サイト": "the official Heroes League website",
+    "と": " and ",
+    "岡山の探究活動ブラッシュアップイベント「BeLive」にてStepByについて発表させていただきました | StepBy": "We Presented StepBy at BeLive, an Inquiry Project Improvement Event in Okayama | StepBy",
+    "ものづくりコンテスト「ヒーローズリーグ」で、StepByがCIVICTECH賞をいただきました | StepBy": "StepBy Honored with the CIVICTECH Award at Heroes League | StepBy",
     "StepBy : 視覚障害者向け地図情報共有アプリ": "StepBy: A Map Information Sharing App for People with Visual Impairments",
     "StepByを開く": "Open StepBy",
     "日本語": "Japanese",
