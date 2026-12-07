@@ -591,6 +591,8 @@ img {
 
 .news-card__title {
   margin: 0 0 14px;
+  /* 短い見出しにも3行分の高さを確保する。長い見出しは省略しない。 */
+  min-height: 4.5em;
   color: #111111;
   font-size: 1.2rem;
   font-weight: 800;
