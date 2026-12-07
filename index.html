@@ -188,39 +188,55 @@
       <div class="news-section__inner">
         <h2 class="section-heading" id="news-heading">お知らせ</h2>
 
-        <div class="news-grid">
+        <div class="news-carousel" aria-label="お知らせ">
+          <button class="news-carousel__button" data-news-prev type="button" aria-label="前のお知らせ" hidden>‹</button>
+        <div class="news-grid" id="news-items">
+          <a class="news-card" href="news/20261207_01.html">
+            <div class="news-card__image-wrap"><img class="news-card__image" src="assets/images/20261207_01.png" alt="情報処理学会の研究発表会でStepByについて発表している様子" loading="lazy"></div>
+            <div class="news-card__body">
+              <h3 class="news-card__title">情報処理学会の研究発表会にてStepByを発表</h3>
+              <time class="news-card__date" datetime="2026-12-07">2026.12.07</time>
+            </div>
+          </a>
+          <a class="news-card" href="news/20261207_00.html">
+            <div class="news-card__image-wrap"><img class="news-card__image" src="assets/images/20261207_00.png" alt="Code for Okayama Meetup #1に参加された皆さまの集合写真" loading="lazy"></div>
+            <div class="news-card__body">
+              <h3 class="news-card__title">Code for Okayama Meetup #1 としてStepByのマッピングイベント開催</h3>
+              <time class="news-card__date" datetime="2026-12-07">2026.12.07</time>
+            </div>
+          </a>
           <a class="news-card" href="news/20261129_01.html">
             <div class="news-card__image-wrap news-image-placeholder" role="img" aria-label="画像準備中">NO IMAGE</div>
             <div class="news-card__body">
-              <h3 class="news-card__title">ものづくりコンテスト「ヒーローズリーグ」で、StepByがCIVICTECH賞をいただきました</h3>
+              <h3 class="news-card__title">ものづくりコンテスト「ヒーローズリーグ」でStepByがCIVICTECH賞を受賞</h3>
               <time class="news-card__date" datetime="2026-11-29">2026.11.29</time>
             </div>
           </a>
           <a class="news-card" href="news/20261129_00.html">
             <div class="news-card__image-wrap news-image-placeholder" role="img" aria-label="画像準備中">NO IMAGE</div>
             <div class="news-card__body">
-              <h3 class="news-card__title">岡山の探究活動ブラッシュアップイベント「BeLive」にてStepByについて発表させていただきました</h3>
+              <h3 class="news-card__title">岡山の探究活動ブラッシュアップイベント「BeLive」にてStepByを発表</h3>
               <time class="news-card__date" datetime="2026-11-29">2026.11.29</time>
             </div>
           </a>
           <a class="news-card" href="news/20261119_02.html">
             <div class="news-card__image-wrap news-image-placeholder" role="img" aria-label="画像準備中">NO IMAGE</div>
             <div class="news-card__body">
-              <h3 class="news-card__title">ものづくり0.クレインラボでStepByについてポスター発表し、micron賞に選ばれました！</h3>
+              <h3 class="news-card__title">ものづくり0.クレインラボでのStepByのポスター発表とmicron賞受賞</h3>
               <time class="news-card__date" datetime="2026-11-19">2026.11.19</time>
             </div>
           </a>
           <a class="news-card" href="news/20261119_01.html">
             <div class="news-card__image-wrap news-image-placeholder" role="img" aria-label="画像準備中">NO IMAGE</div>
             <div class="news-card__body">
-              <h3 class="news-card__title">StepByがTechnovation Girls Japan 2026でファイナリストに選ばれました！</h3>
+              <h3 class="news-card__title">StepByがTechnovation Girls Japan 2026のファイナリストに選出</h3>
               <time class="news-card__date" datetime="2026-11-19">2026.11.19</time>
             </div>
           </a>
           <a class="news-card" href="news/20261119_00.html">
             <div class="news-card__image-wrap news-image-placeholder" role="img" aria-label="画像準備中">NO IMAGE</div>
             <div class="news-card__body">
-              <h3 class="news-card__title">StepByがTechnovation Girls 2026でセミファイナリストに選ばれました！</h3>
+              <h3 class="news-card__title">StepByがTechnovation Girls 2026のセミファイナリストに選出</h3>
               <time class="news-card__date" datetime="2026-11-19">2026.11.19</time>
             </div>
           </a>
@@ -229,14 +245,17 @@
               <img
                 class="news-card__image"
                 src="assets/images/20260406_00.png"
-                alt="StepByの公式Webサイトを開設しました！"
+                alt="StepBy公式Webサイトの開設"
               >
             </div>
             <div class="news-card__body">
-              <h3 class="news-card__title">StepByの公式Webサイトを開設しました！</h3>
+              <h3 class="news-card__title">StepBy公式Webサイトの開設</h3>
               <time class="news-card__date" datetime="2026-04-06">2026.04.06</time>
             </div>
           </a>
+        </div>
+          <button class="news-carousel__button" data-news-next type="button" aria-label="次のお知らせ" hidden>›</button>
+          <p class="news-carousel__status" data-news-status aria-live="polite" aria-atomic="true"></p>
         </div>
       </div>
     </section>
@@ -514,5 +533,6 @@
   <script src="scripts/site-config.js"></script>
   <script src="scripts/i18n.js"></script>
   <script src="scripts/main.js"></script>
+  <script src="scripts/news-carousel.js"></script>
 </body>
 </html>
