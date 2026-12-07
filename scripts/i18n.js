@@ -5,6 +5,14 @@
   // 同じアクセシブルな要素を日本語・英語の両方で利用する。
   const STORAGE_KEY = "stepby-hp-language";
   const translations = {
+    "ヒーローズ・リーグ2026にて、StepByがOpenStreetMap賞とCIVICTECH賞を受賞": "StepBy Receives the OpenStreetMap and CIVICTECH Awards at Heroes League 2026",
+    "ヒーローズ・リーグ2026にて、StepByがOpenStreetMap賞とCIVICTECH賞を受賞 | StepBy": "StepBy Receives the OpenStreetMap and CIVICTECH Awards at Heroes League 2026 | StepBy",
+    "2026年12月5日（土）、ものづくりコンテスト「ヒーローズ・リーグ2026」の決勝審査会が開催されました。": "The final judging session of the Heroes League 2026 development competition took place on Saturday, December 5, 2026.",
+    "ヒーローズ・リーグは、スポンサー企業や個人などから多彩な賞が提供される開発コンテストです。今年は461件の応募作品に対し、70の賞が用意されました。": "Heroes League is a development competition featuring a wide range of awards offered by sponsoring companies and individuals. This year, 70 awards were available for 461 submitted projects.",
+    "StepByも本コンテストに参加させていただき、「OpenStreetMap賞」と「CIVICTECH賞」の二つの賞をいただきました。": "We were honored to participate in the competition with StepBy and receive both the OpenStreetMap Award and the CIVICTECH Award.",
+    "このような評価をいただけましたことに、心より感謝申し上げます。今後も皆さまからのご意見を大切にしながら、StepByの開発と改善に取り組んでまいります。": "We are sincerely grateful for this recognition. We will continue developing and improving StepBy while valuing everyone's feedback.",
+    "コンテストの詳細は、": "For details of the competition, visit ",
+    "ヒーローズ・リーグ2026の公式サイト": "the official Heroes League 2026 website",
     "Code for Okayama Meetup #1 としてStepByのマッピングイベント開催": "StepBy Mapping Event Held as Code for Okayama Meetup #1",
     "情報処理学会の研究発表会にてStepByを発表": "StepBy Presented at an Information Processing Society of Japan Research Meeting",
     "Code for Okayama Meetup #1に参加された皆さまの集合写真": "Group photo of participants at Code for Okayama Meetup #1",
