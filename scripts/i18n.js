@@ -89,16 +89,16 @@
     "ログイン": "Sign In",
     "初めてアプリを使う場合も、2回目以降のログインの場合でも「Googleでログイン」ボタンをタップし、画面に従ってください。（左図赤枠）ゲストアカウントで入りたい場合は、「ゲストアカウントで入る」ボタンをタップしてください。": "Whether this is your first time using the app or you are returning, tap “Sign in with Google” and follow the instructions. To use a guest account, tap “Continue as Guest.”",
     "ログインが終わると、右図のような歩きスマホ禁止のウィンドウが出ますので、「はい」をタップしてください。": "After signing in, a safety notice asking you not to use your phone while walking appears. Tap “Yes” to continue.",
-    "点字ブロック記録": "Record Tactile Paving",
-    "点字ブロック記録機能とは、点字ブロックのある道を実際に歩いて、その敷設位置をアプリ内に記録する機能です。": "This feature records the location of tactile paving while you walk along a route where it is installed.",
+    "道情報共有機能": "Record Tactile Paving",
+    "道情報共有機能とは、点字ブロックのある道を実際に歩いて、その敷設位置をアプリ内に記録する機能です。": "This feature records the location of tactile paving while you walk along a route where it is installed.",
     "①点字ブロックのある道に立ち、マップ画面（ログインして一番最初に出る画面）を開きます。": "1. Stand on a route with tactile paving and open the map screen, which appears first after signing in.",
     "②地図の真下にある緑の記録ボタンを押して歩き始めます。": "2. Press the green Record button below the map and start walking.",
     "③横断歩道など一時的に点字ブロックが途切れている場所は、記録ボタン右の一時停止ボタンを押して記録を一時停止しましょう。点字ブロックがある場所に来たら再開してください。": "3. If tactile paving is temporarily interrupted, such as at a crosswalk, pause recording and resume when you reach tactile paving again.",
     "④点字ブロックのある道が終わったら、停止ボタンを押して記録を停止してください。確認ウィンドウが出るので、本当にこの記録でよければ記録を保存しましょう。": "4. At the end of the tactile paving, stop recording. Review the confirmation window and save the record if it is correct.",
-    "道情報投稿": "Post Road Information",
-    "道情報投稿機能とは、音の鳴る信号機や歩道橋の入り口といった、視覚障害者に役立つ、地図上に一つの点で表せる情報を共有できる機能です。": "This feature lets you share useful point-based information, such as audible traffic signals and entrances to pedestrian bridges.",
-    "①投稿したい道情報を現実世界で見つけたら、StepByのマップ画面を開きます。": "1. When you find road information to share, open the StepBy map.",
-    "②道情報の場所を地図で探してタップし、道情報の投稿画面に移動します。": "2. Find and tap the location on the map to open the submission screen.",
+    "地点情報共有機能": "Post Road Information",
+    "地点情報共有機能とは、音の鳴る信号機や歩道橋の入り口といった、視覚障害者に役立つ、地図上に一つの点で表せる情報を共有できる機能です。": "This feature lets you share useful point-based information, such as audible traffic signals and entrances to pedestrian bridges.",
+    "①投稿したい地点情報を現実世界で見つけたら、StepByのマップ画面を開きます。": "1. When you find road information to share, open the StepBy map.",
+    "②地点情報の場所を地図で探してタップし、地点情報の投稿画面に移動します。": "2. Find and tap the location on the map to open the submission screen.",
     "③道情報の特徴に合わせて、タグ、詳細の文章、写真を入力します。": "3. Add tags, a description, and photos as appropriate.",
     "④情報を入力出来たら、最後に投稿ボタンを押します。": "4. When finished, press the Post button.",
     "地図情報表示": "Show Map Information",
@@ -111,7 +111,7 @@
     "StepBy全体の統計": "Overall StepBy Statistics",
     "今日時点の累計": "Totals as of today",
     "総点字ブロック記録距離": "Total tactile-paving distance recorded",
-    "総道情報投稿件数": "Total road-information posts",
+    "総地点情報投稿件数": "Total road-information posts",
     "総ユーザー数": "Total users",
     "読み込み中": "Loading",
     "点字ブロック記録距離ランキング": "Tactile-Paving Distance Ranking",
@@ -160,7 +160,7 @@
     ,"ログイン画面": "Sign-in screen"
     ,"歩きスマホ禁止の確認画面": "Safety notice against using a phone while walking"
     ,"点字ブロック記録のデモ動画": "Tactile-paving recording demo video"
-    ,"道情報投稿のデモ動画": "Road-information posting demo video"
+    ,"地点情報共有のデモ動画": "Road-information posting demo video"
     ,"地図情報を表示したマップ画面": "Map screen showing map information"
     ,"地図の表示設定画面": "Map display settings screen"
     ,"その他設定画面": "Other settings screen"
